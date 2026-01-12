@@ -18,11 +18,11 @@ let
     else throw "Unsupported OS for opencode";
 
   # Latest version
-  version = "1.0.62";
+  version = "1.1.14";
 
   # SHA256 hashes for npm packages (nix base32 format)
   hashes = {
-    x86_64-linux = "1kvld2asdhfv9whdzyx4sma7nv61w8wr484iik5vsq5vl1j73iym";
+    x86_64-linux = "0dy1rz2i17prsqb9yddjbcx3np665qqwjf9cdp0vpdfrpw5dz38f";
     aarch64-linux = "0mz6yl3jzkjz1w13pw1k2isrcml69ynzb94lglg298mbqvx8v23l";
     x86_64-darwin = "1sy1a2s6imwy177m3dj23vr4racgz307pi3fk16ci8dknvn19cy1";
     aarch64-darwin = "13gd9grkngqbkx3iqchsrsma3b2n9svdn00xzik7cx30jpyf049x";
